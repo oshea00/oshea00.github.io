@@ -9,10 +9,30 @@
       <url>https://oshea00.github.io/images/site-card.png</url>
       <link>https://oshea00.github.io/images/site-card.png</link>
     </image>
-    <generator>Hugo -- 0.169.0</generator>
+    <generator>Hugo -- 0.170.1</generator>
     <language>en-us</language>
-    <lastBuildDate>Thu, 29 Oct 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 02 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://oshea00.github.io/tags/ai/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>AI Positioning for a Bailout?</title>
+      <link>https://oshea00.github.io/posts/ai-bailout-positioning/</link>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://oshea00.github.io/posts/ai-bailout-positioning/</guid>
+      <description>Are we seeing the large frontier model companies and their investors positioning for a future bailout?</description>
+      <content:encoded><![CDATA[<figure class="align-center ">
+    <img loading="lazy" src="images/cutecomputerbailout.png#center"/> 
+</figure>
+
+<p>In the 2015 movie &ldquo;The Big Short,&rdquo; there is a scene at the end where Mark Baum, played by Steve Carell, realizes the entire banking system was not acting irrationally or recklessly by ignoring the massive risks in the subprime market: &ldquo;They knew&hellip; They knew taxpayers would bail them out. They weren&rsquo;t being stupid. They just didn&rsquo;t care.&rdquo;</p>
+<p>I think we are seeing signs of a repeat of history in the AI market. The Mark Baum character was based on a real investor, <a href="https://en.wikipedia.org/wiki/Steve_Eisman">Steve Eisman</a>, who has been pointing out similar signposts in today&rsquo;s market that may be worth paying attention to. This summer he sold his long-held Alphabet stake (GOOG) saying <a href="https://www.fool.com/investing/2026/08/03/big-short-investor-steve-eisman-just-issued-a-4/">&ldquo;It&rsquo;s all one trade.&rdquo;</a> More than 38% of the S&amp;P 500 index is in tech companies associated with the AI buildout.</p>
+<p>This won&rsquo;t be an article on investing strategy. There are many sources out there related to the markets: the circular financing, the off-book debt vehicles, the creative accounting underpinning valuations and revenue (for example, over-extended depreciation schedules), all of which have drawn more attention since the recent Anthropic IPO. The numbers are staggering, with Bain &amp; Company estimating that AI companies will need a combined $2 trillion of annual revenue by 2030 to pay for the buildout and will likely fall short by about <a href="https://www.scmp.com/tech/tech-trends/article/3326510/ai-industry-faces-us800-billion-revenue-shortfall-amid-data-centre-expansion-bain">$800 billion</a>.</p>
+<p>Have we seen evidence that AI companies are positioning for a possible bailout? CEOs such as Sam Altman and Dario Amodei have said their models are too dangerous for wide release, and have even asked for direct government intervention and regulation, which would shift responsibility for safety onto the U.S. government.  We&rsquo;ve seen the &ldquo;Department of War&rdquo; treat Anthropic as practically a munitions vendor. Once AI becomes an intrinsic part of U.S. government defense, it will be much more difficult to allow these companies to fail. And in late 2025, OpenAI&rsquo;s CFO made a Freudian-like slip when she said she wanted the U.S. government to &ldquo;backstop&rdquo; the company&rsquo;s infrastructure loans. Although these statements have since been walked back or reframed, they lend some credibility to the positioning argument.</p>
+<p>There are many possible outcomes in a post-bailout world where governments step in and regulate AI development and usage. The impact on taxpayers will be significant, and it&rsquo;s not clear what they&rsquo;ll be getting in return. When things go wrong, who is accountable?</p>
+<p>Frontier model providers are being sent massive amounts of proprietary data every day. What happens to this data when a company fails? We&rsquo;re already seeing an uptick (to put it mildly) in AI-assisted cyberattacks stealing data. It will take a lot of investment to secure this data and provide transparency on how it is being secured and protected from misuse.</p>
+<p>Any U.S. administration that feels politically threatened can use government agencies such as the FCC, FAA, and DOJ, among others, to pressure critics. To that kind of administration, a big pile of data detailing our private lives, along with the valuable work of other companies, will be a tempting resource, and one we must protect.</p>
+<p>In 2008, taxpayers got very little say in what came next. If we end up paying for the next bailout, the price should be accountability: security standards,  limits on who can access our data, and real transparency about how these systems are used. This time, we should know exactly what we&rsquo;re paying for.</p>
+]]></content:encoded>
+    </item>
     <item>
       <title>TinyGPT Visualizer: Tools for Exploring the Souls of Large Language Models</title>
       <link>https://oshea00.github.io/posts/tinygpt-visualizer/</link>
